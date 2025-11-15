@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+  }
+
+
+.date{
+    width: 50px;
+    height: 50px;
+    background-color: #5012D5;
+    font-size: 24px;
+    font-weight: 400;
+    color: #84FF81;
+    padding: 13px;
+    box-sizing: border-box;
+    margin-left: 52px;
+
+}
+.month{
+    width: 70px;
+    height: 34px;
+    font-size: 24px;
+    font-weight: 400;
+    margin-left: 52px;
+    font-family: "BPG Nino Mkhedruli", sans-serif;
+}
+
+
+
+
+
+
+nav{
+    display: flex;
+    gap: 87px;
+    margin-left: 62px;
+    margin-top: 66px;
+
+}
+
+
+  a{
+    text-decoration: none;
+    color: #8D81FF;
+    font-size: 24px;
+    font-weight: 700;
+    display: inline;
+    
+}
+
+ #active{
+    color: #4E6FAE;
+    display: inline;
+ }  
+
+ #ff{
+    display: inline;
+ } 
+
+
+ p{
+    width: 70px;
+    height: 34px;
+    font-size: 24px;
+    font-weight: 400;
+    color: #8D81FF;
+ }
+ .nn{
+    width: 578px;
+    height: 34px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #4E6FAE;
+    margin-left: 52px;
+
+ }
+ .b{
+    display: inline;
+    width: 447px;
+    height: 280px;
+ }
+ 
+.k{
+    width: 50px;
+    height: 50px;
+}
+#line{
+    
+   
+    background-color: #5012D5;
+    width: 2px;
+    height: 48px;
+    display: inline-block;
+    margin: 0px 41px ;
+}
+.y{
+    width: 71px;
+    height: 49px;
+}
+.t{
+    width: 50%;
+}
+.ii{
+   
+    color: #4E6FAE;
+
+}
+.uu{
+    width: 50%;
+}
+.f{
+    width: 447px;
+    height: 280px;
+}
+.part-1{
+    display: flex;
+    gap: 30px;
+    margin-left: 52px;
+    
+}
+.text{
+    font-size: 16px;
+    font-weight: 400;
+    color: #4E6FAE;
+    width: 778px;
+    height: 281px;
+}
+.part-2{
+    display: flex;
+    gap: 30px;
+    margin-left: 52px;
+}
+#html{
+    width: 223px;
+    height: 58px;
+    font-size: 48px;
+    font-weight: 700;
+    color: #30CBC2;
+    margin-top: 54px;
+}
+.part-3{
+      margin-left: 52px;
+}
+.webs{
+    margin-left: 52px;
+    margin-top: 143px;
+}
+
+#text1{
+    font-family: "BPG Square", sans-serif;
+}
+#text2{
+    font-family: "BPG Square", sans-serif;
+}
+#text3{
+    font-family: "BPG Nostalgia", sans-serif;
+}
